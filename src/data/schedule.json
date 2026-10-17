@@ -1,0 +1,187 @@
+[
+  {
+    "day": "Monday",
+    "classes": [
+      {
+        "start": "08:00",
+        "end": "09:30",
+        "title": "Sunrise Flow",
+        "teacher": "Shandy Nug"
+      },
+      {
+        "start": "09:30",
+        "end": "11:00",
+        "title": "Vinyasa Flow All Levels",
+        "teacher": "Diaz Diaz"
+      },
+      {
+        "start": "16:00",
+        "end": "17:30",
+        "title": "Slow Flow Vinyasa All Levels",
+        "teacher": "Aline"
+      },
+      {
+        "start": "17:30",
+        "end": "19:00",
+        "title": "Vinyasa Flow All Levels",
+        "teacher": "Astra"
+      }
+    ]
+  },
+  {
+    "day": "Tuesday",
+    "classes": [
+      {
+        "start": "08:00",
+        "end": "09:30",
+        "title": "Power Yoga",
+        "teacher": "Ari"
+      },
+      {
+        "start": "09:30",
+        "end": "11:00",
+        "title": "Anti Gravity",
+        "teacher": "Mano Hara"
+      },
+      {
+        "start": "16:00",
+        "end": "17:30",
+        "title": "Hatha Flow",
+        "teacher": "Yuni"
+      },
+      {
+        "start": "17:30",
+        "end": "19:00",
+        "title": "Yin Sound Healing",
+        "teacher": "Yuni"
+      }
+    ]
+  },
+  {
+    "day": "Wednesday",
+    "classes": [
+      {
+        "start": "08:00",
+        "end": "09:30",
+        "title": "Hatha Flow",
+        "teacher": "Mano Hara"
+      },
+      {
+        "start": "09:30",
+        "end": "11:00",
+        "title": "Vinyasa Flow",
+        "teacher": "Diaz Diaz"
+      },
+      {
+        "start": "16:00",
+        "end": "17:30",
+        "title": "Ashtanga",
+        "teacher": "Shandy Nug"
+      },
+      {
+        "start": "17:30",
+        "end": "19:00",
+        "title": "Anti Gravity",
+        "teacher": "Mano Hara"
+      }
+    ]
+  },
+  {
+    "day": "Thursday",
+    "classes": [
+      {
+        "start": "08:00",
+        "end": "09:00",
+        "title": "Sunrise Flow",
+        "teacher": "Vicky"
+      },
+      {
+        "start": "09:30",
+        "end": "11:00",
+        "title": "Hatha Flow",
+        "teacher": "Julie"
+      },
+      {
+        "start": "16:00",
+        "end": "17:30",
+        "title": "Yin & Yang",
+        "teacher": "Astra"
+      },
+      {
+        "start": "17:30",
+        "end": "19:00",
+        "title": "Sunset Flow",
+        "teacher": "Shandy Nug"
+      }
+    ]
+  },
+  {
+    "day": "Friday",
+    "classes": [
+      {
+        "start": "08:00",
+        "end": "09:30",
+        "title": "Sunrise Flow",
+        "teacher": "Julie"
+      },
+      {
+        "start": "09:30",
+        "end": "11:00",
+        "title": "Vinyasa Flow All Levels",
+        "teacher": "Nina"
+      },
+      {
+        "start": "16:00",
+        "end": "17:30",
+        "title": "Anti Gravity",
+        "teacher": "Yuni"
+      },
+      {
+        "start": "17:30",
+        "end": "19:00",
+        "title": "Hatha Gentle & Chakra Meditation (donation class)",
+        "teacher": "Yuni"
+      }
+    ]
+  },
+  {
+    "day": "Saturday",
+    "classes": [
+      {
+        "start": "08:00",
+        "end": "09:30",
+        "title": "Sunrise Flow",
+        "teacher": "Yuni"
+      },
+      {
+        "start": "09:30",
+        "end": "11:00",
+        "title": "Creative Vinyasa",
+        "teacher": "Diaz Diaz"
+      },
+      {
+        "start": "16:00",
+        "end": "17:30",
+        "title": "Vinyasa Flow",
+        "teacher": "Shandy Nug"
+      },
+      {
+        "start": "17:30",
+        "end": "19:00",
+        "title": "Sunset Flow",
+        "teacher": "Ari"
+      }
+    ]
+  },
+  {
+    "day": "Sunday",
+    "classes": [
+      {
+        "start": "09:30",
+        "end": "11:00",
+        "title": "Sunday Morning Flow",
+        "teacher": "Carlotta"
+      }
+    ]
+  }
+]

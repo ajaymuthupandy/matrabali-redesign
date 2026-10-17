@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# raw/AI-upscaled image sources (public/ holds the optimized output)
+/assets
